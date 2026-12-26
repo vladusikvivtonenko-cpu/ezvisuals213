@@ -1,0 +1,20 @@
+{
+  "screen.quickgrab.delay": "Пауза: %s мс",
+  "category.quickgrab": "Quick Grab",
+  "screen.quickgrab.title": "Quick Grab: управление",
+  "screen.quickgrab.key": "Слот %s: %s",
+  "screen.quickgrab.press": "> Нажмите клавишу (Esc — снять) <",
+  "message.quickgrab.unavailable": "Недоступно в креативе, режиме наблюдателя и верхом на транспорте с инвентарём",
+  "message.quickgrab.not_opened": "Инвентарь не открылся",
+  "message.quickgrab.nothing": "Слот пуст или курсор уже занят",
+  "message.quickgrab.rejected": "Сервер не подтвердил взятие предмета",
+  "key.quickgrab.slot1": "Взять предмет из слота 1",
+  "key.quickgrab.slot2": "Взять предмет из слота 2",
+  "key.quickgrab.slot3": "Взять предмет из слота 3",
+  "key.quickgrab.slot4": "Взять предмет из слота 4",
+  "key.quickgrab.slot5": "Взять предмет из слота 5",
+  "key.quickgrab.slot6": "Взять предмет из слота 6",
+  "key.quickgrab.slot7": "Взять предмет из слота 7",
+  "key.quickgrab.slot8": "Взять предмет из слота 8",
+  "key.quickgrab.slot9": "Взять предмет из слота 9"
+}
